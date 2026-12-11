@@ -1,0 +1,5 @@
+[functions.employee-account-admin]
+verify_jwt = true
+
+[functions.employee-auth-callback]
+verify_jwt = false

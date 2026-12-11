@@ -1,0 +1,24 @@
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Supabase local temporary files
+supabase/.temp/
